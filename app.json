@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "KinesIA App Ficha 2026",
+    "slug": "kinesia-app-ficha-sdk58-2026",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true
+    },
+    "plugins": [
+      "expo-image-picker"
+    ],
+    "extra": {
+      "mode": "demo-local-ficha-movil"
+    }
+  }
+}
